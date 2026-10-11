@@ -11,7 +11,7 @@
     "password": "Free copy",
     "rate": "Medium Demon, Featured",
     "v_enjoyment": 4,
-    "enjoyment": "5.5/10",
+    "enjoyment": "6.33/10",
     "records": [
         {
             "user": "Beli9002",
@@ -21,6 +21,15 @@
             "time": "00:04:20.454",
             "hz": "240",
             "enjoyment": 7
+        },
+        {
+            "user": "TurboFlash",
+            "link": "https://youtu.be/AygtkZtb4YE?si=KkWzcHmdpMBFUjsc",
+            "percent": 100,
+            "coins": 0,
+            "time": "00:01:48.500",
+            "hz": "240",
+            "enjoyment": 8
         },
         {
             "user": "Stretcho",

@@ -11,8 +11,17 @@
     "password": "Free copy",
     "rate": "Medium Demon, Rated",
     "v_enjoyment": 3,
-    "enjoyment": "3/10",
+    "enjoyment": "3.5/10",
     "records": [
+        {
+            "user": "Beli9002",
+            "link": "https://www.youtube.com/watch?v=uESIoPXGfN0&t=0s",
+            "percent": 100,
+            "coins": 2,
+            "time": "00:01:35.979",
+            "hz": "240",
+            "enjoyment": 4
+        },
         {
             "user": "Stretcho",
             "link": "https://www.youtube.com/watch?v=2hTNppIe-Xw",
