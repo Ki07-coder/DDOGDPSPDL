@@ -5,6 +5,10 @@ export default {
         </main>
         <div v-else class="page-changelog">
             <div class="change">
+                <h2>22/11/2026</h2>
+                <p>"BOBER CHALLENGE" has been placed at #38, pushing "MoPlPl2" into the extended list.</p>
+            </div>
+            <div class="change">
                 <h2>05/09/2026</h2>
                 <p>"Volcano Cave" has been placed at #24, pushing "HOW DO I PLATFORMER" into the extended list.</p>
                 <p>"2 rooms lvl" has been placed at #31, pushing "Thisishowyoueataburger" into the extended list.</p>

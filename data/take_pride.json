@@ -13,5 +13,14 @@
     "v_enjoyment": 7,
     "enjoyment": "7/10",
     "records": [
+        {
+            "user": "Gold",
+            "link": "https://youtu.be/ONYNZStBAJU?si=p-CJBbazN_jAALsO",
+            "percent": 100,
+            "coins": 0,
+            "time": "00:25:15.512",
+            "hz": "240",
+            "enjoyment": 7
+        }
     ]
 }
