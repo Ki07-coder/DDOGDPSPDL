@@ -11,7 +11,16 @@
     "password": "Free copy",
     "rate": "Insane Demon, Featured",
     "v_enjoyment": 7,
-    "enjoyment": "7/10",
+    "enjoyment": "6.5/10",
     "records": [
+        {
+            "user": "Gold",
+            "link": "https://youtu.be/OWk1hMfCJds?si=8WF138Jz5PL9c2sY",
+            "percent": 100,
+            "coins": 0,
+            "time": "00:00:14.620",
+            "hz": "240",
+            "enjoyment": 6
+        }
     ]
 }
