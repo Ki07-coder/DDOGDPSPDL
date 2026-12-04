@@ -5,6 +5,10 @@ export default {
         </main>
         <div v-else class="page-changelog">
             <div class="change">
+                <h2>04/12/2026</h2>
+                <p>"BOBER CHALLENGE" has been removed from the list due to being unrated, pushing "MoPlPl2" back into the main list.</p>
+            </div>
+            <div class="change">
                 <h2>22/11/2026</h2>
                 <p>"BOBER CHALLENGE" has been placed at #38, pushing "MoPlPl2" into the extended list.</p>
             </div>
